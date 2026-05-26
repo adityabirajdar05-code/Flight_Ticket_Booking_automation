@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry excluding="**" kind="src" output="target/classes" path="src/main/resources">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" output="target/test-classes" path="src/test/java">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="**" kind="src" output="target/test-classes" path="src/test/resources">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/auto-service-annotations-1.1.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/auto-service-annotations-1.1.1-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/byte-buddy-1.18.4.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/byte-buddy-1.18.4-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/error_prone_annotations-2.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/error_prone_annotations-2.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/failureaccess-1.0.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/failureaccess-1.0.3-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/guava-33.5.0-jre.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/guava-33.5.0-jre-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/j2objc-annotations-3.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/j2objc-annotations-3.1-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/jspecify-1.0.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/jspecify-1.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-api-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-api-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-common-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-common-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-context-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-context-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-exporter-logging-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-exporter-logging-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-common-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-common-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-extension-autoconfigure-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-extension-autoconfigure-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-extension-autoconfigure-spi-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-logs-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-logs-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-metrics-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-metrics-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-trace-1.58.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/opentelemetry-sdk-trace-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-api-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-api-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-chrome-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-chrome-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-chromium-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-chromium-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v142-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v142-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v143-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v143-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v144-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-devtools-v144-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-edge-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-edge-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-firefox-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-firefox-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-http-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-http-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-ie-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-ie-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-java-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-java-4.40.0.zip"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-java-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-json-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-json-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-manager-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-manager-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-os-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-os-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-remote-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-remote-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-safari-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-safari-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-support-4.40.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/fsdtesting_101/eclipse-workspace/Auto/jar/selenium-support-4.40.0-sources.jar"/>
+	<classpathentry kind="con" path="org.testng.TESTNG_CONTAINER"/>
+	<classpathentry kind="output" path="target/classes"/>
+</classpath>
