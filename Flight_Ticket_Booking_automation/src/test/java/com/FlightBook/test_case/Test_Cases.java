@@ -2,7 +2,7 @@ package com.FlightBook.test_case;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
-//import org.testng.annotations.AfterTest;
+import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
@@ -30,9 +30,9 @@ public class Test_Cases {
 		homepage.clickSearchBtn();
 	}
 	
-//	@AfterTest
-//	public void Close_Browser() {
-//		driver.close();
-//	}
+	@AfterTest
+	public void Close_Browser() {
+		driver.close();
+	}
 
 }
